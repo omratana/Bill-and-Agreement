@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Kantumruy+Pro:wght@400;500;600;700&family=Noto+Sans+Khmer:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Moul&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Siemreap&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans Khmer", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", "Inter", sans-serif;
+  --font-khmer: "Noto Sans Khmer", sans-serif;
+  --font-moul: "Moul", serif;
+
+  --animate-blob: blob 7s infinite;
+}
+
+@keyframes blob {
+  0% { transform: translate(0px, 0px) scale(1); }
+  33% { transform: translate(30px, -50px) scale(1.1); }
+  66% { transform: translate(-20px, 20px) scale(0.9); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
+
+@layer utilities {
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+  }
+}
+
+.font-khmer-doc {
+  font-family: "Siemreap", "Kantumruy Pro", serif;
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.doc-dot-field {
+  display: inline-block;
+  border-bottom: 1.35px dotted #111827;
+  padding: 0 3px 1px 3px;
+  line-height: 1.35;
+  vertical-align: baseline;
+  text-align: center;
+  min-height: 1.35em;
+}
+
+.doc-dot-field-left {
+  display: inline-block;
+  border-bottom: 1.35px dotted #111827;
+  padding: 0 4px 1px 4px;
+  line-height: 1.35;
+  vertical-align: baseline;
+  text-align: left;
+  min-height: 1.35em;
+}
+
+@page agreement-landscape {
+  size: A4 landscape;
+  margin: 0;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+  
+  html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Reset table borders */
+  table { border-collapse: collapse !important; width: 100% !important; }
+
+  /* Ensure long reports don't get cut off */
+  html, body {
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  body.printing-agreement #root {
+    display: none !important;
+  }
+
+  body.printing-agreement .no-print {
+    display: none !important;
+  }
+
+  body.printing-agreement .print-only-root {
+    display: block !important;
+    position: static !important;
+    width: 297mm !important;
+    height: 210mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    transform: none !important;
+    box-shadow: none !important;
+    border: none !important;
+    page: agreement-landscape;
+  }
+
+  body.printing-agreement .a4-landscape-sheet {
+    width: 297mm !important;
+    height: 210mm !important;
+    min-height: 210mm !important;
+    max-height: 210mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    overflow: hidden !important;
+    page-break-after: avoid;
+    page-break-inside: avoid;
+    page: agreement-landscape;
+  }
+}

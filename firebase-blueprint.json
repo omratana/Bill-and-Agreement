@@ -1,0 +1,197 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "A user of the application",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "username": { "type": "string" },
+        "role": { "type": "string", "enum": ["Administrator", "Editor", "Cashier"] },
+        "isPremium": { "type": "boolean" },
+        "password": { "type": "string" }
+      },
+      "required": ["id", "name", "username", "role"]
+    },
+    "InvoiceItem": {
+      "title": "Invoice Item",
+      "description": "An item in an invoice",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "service": { "type": "string" },
+        "prestation": { "type": "string" },
+        "priceUsd": { "type": "number" },
+        "quantity": { "type": "number" },
+        "unit": { "type": "string" }
+      },
+      "required": ["id", "service", "prestation", "priceUsd", "quantity"]
+    },
+    "Invoice": {
+      "title": "Invoice",
+      "description": "An invoice for a patient visit",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "invoiceNumber": { "type": "string" },
+        "date": { "type": "string" },
+        "patientId": { "type": "string" },
+        "patientName": { "type": "string" },
+        "gender": { "type": "string" },
+        "age": { "type": "number" },
+        "origin": { "type": "string" },
+        "residence": { "type": "string" },
+        "guichet": { "type": "string" },
+        "cashier": { "type": "string" },
+        "status": { "type": "string" },
+        "doctor": { "type": "string" },
+        "doctorExt": { "type": "string" },
+        "paymentType": { "type": "string" },
+        "items": { "type": "array", "items": { "$ref": "#/entities/InvoiceItem" } },
+        "notes": { "type": "string" },
+        "ctScanStandby": { "type": "string" },
+        "amountReceivedUsd": { "type": "number" },
+        "exchangeRate": { "type": "number" },
+        "totalAmount": { "type": "number" },
+        "totalKhr": { "type": "number" },
+        "settledAt": { "type": "string" },
+        "settledBy": { "type": "string" },
+        "settlementId": { "type": "string" },
+        "agreementId": { "type": "string" },
+        "agreementStatus": { "type": "string", "enum": ["signed", "not_needed"] }
+      },
+      "required": ["id", "invoiceNumber", "date", "patientId", "patientName", "gender", "age", "guichet", "cashier", "paymentType", "items", "amountReceivedUsd", "exchangeRate"]
+    },
+    "Settlement": {
+      "title": "Settlement",
+      "description": "A settlement of invoices",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "timestamp": { "type": "string" },
+        "startDate": { "type": "string" },
+        "endDate": { "type": "string" },
+        "totalInvoices": { "type": "number" },
+        "totalAmountUsd": { "type": "number" },
+        "settledAmountUsd": { "type": "number" },
+        "settledAmountKhr": { "type": "number" },
+        "cashier": { "type": "string" },
+        "notes": { "type": "string" },
+        "invoiceIds": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["id", "timestamp", "startDate", "endDate", "totalInvoices", "totalAmountUsd", "settledAmountUsd", "cashier", "invoiceIds"]
+    },
+    "SettingsServicePrestationConfig": {
+      "title": "Settings Service Prestation Config",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "priceUsd": { "type": "number" }
+      },
+      "required": ["id", "name", "priceUsd"]
+    },
+    "SettingsServiceConfig": {
+      "title": "Settings Service Config",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "prestations": { "type": "array", "items": { "$ref": "#/entities/SettingsServicePrestationConfig" } }
+      },
+      "required": ["id", "name", "prestations"]
+    },
+    "Settings": {
+      "title": "Settings",
+      "description": "Global application settings",
+      "type": "object",
+      "properties": {
+        "layout": { "type": "string" },
+        "doctors": { "type": "array", "items": { "type": "string" } },
+        "hiddenDoctors": { "type": "array", "items": { "type": "string" } },
+        "services": { "type": "array", "items": { "$ref": "#/entities/SettingsServiceConfig" } }
+      }
+    },
+    "Agreement": {
+      "title": "Agreement",
+      "description": "Sihanouk Referral Hospital patient additional service payment agreement record",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "ownerId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "payerName": { "type": "string", "maxLength": 200 },
+        "payerGender": { "type": "string", "maxLength": 40 },
+        "payerAge": { "type": "string", "maxLength": 20 },
+        "payerIdNumber": { "type": "string", "maxLength": 80 },
+        "payerPhone": { "type": "string", "maxLength": 60 },
+        "village": { "type": "string", "maxLength": 160 },
+        "commune": { "type": "string", "maxLength": 160 },
+        "district": { "type": "string", "maxLength": 160 },
+        "province": { "type": "string", "maxLength": 160 },
+        "relationship": { "type": "string", "maxLength": 80 },
+        "patientName": { "type": "string", "maxLength": 200 },
+        "patientGender": { "type": "string", "maxLength": 40 },
+        "patientAge": { "type": "string", "maxLength": 20 },
+        "nssfCardNumber": { "type": "string", "maxLength": 100 },
+        "patientPhone": { "type": "string", "maxLength": 60 },
+        "department": { "type": "string", "maxLength": 200 },
+        "coverageType": { "type": "string", "enum": ["nssf", "equity"] },
+        "serviceName": { "type": "string", "maxLength": 300 },
+        "currencyUnit": { "type": "string", "enum": ["រៀល", "$"] },
+        "hospitalFee": { "type": "string", "maxLength": 60 },
+        "nssfFee": { "type": "string", "maxLength": 60 },
+        "equityFee": { "type": "string", "maxLength": 60 },
+        "additionalFee": { "type": "string", "maxLength": 60 },
+        "autoCalculateBalance": { "type": "boolean" },
+        "agreementTime": { "type": "string", "maxLength": 30 },
+        "agreementDay": { "type": "string", "maxLength": 20 },
+        "agreementMonth": { "type": "string", "maxLength": 40 },
+        "agreementYear": { "type": "string", "maxLength": 20 },
+        "printSignerNameUnderThumbprint": { "type": "boolean" }
+      },
+      "required": ["id", "ownerId", "createdAt", "updatedAt"]
+    },
+    "UserSettings": {
+      "title": "Agreement User Settings",
+      "description": "Custom department lists, service lists, and required field preferences for Agreements",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128 },
+        "departmentOptions": { "type": "array", "items": { "type": "string" } },
+        "serviceOptions": { "type": "array", "items": { "type": "string" } },
+        "requiredFields": { "type": "array", "items": { "type": "string" } },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "departmentOptions", "serviceOptions", "requiredFields", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/invoices/{invoiceId}": {
+      "schema": { "$ref": "#/entities/Invoice" },
+      "description": "Stores all invoices"
+    },
+    "/settlements/{settlementId}": {
+      "schema": { "$ref": "#/entities/Settlement" },
+      "description": "Stores all settlements"
+    },
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/User" },
+      "description": "Stores all users"
+    },
+    "/global_settings/settings": {
+      "schema": { "$ref": "#/entities/Settings" },
+      "description": "Stores global app settings"
+    },
+    "/agreements/{agreementId}": {
+      "schema": { "$ref": "#/entities/Agreement" },
+      "description": "Stores signed patient additional-service agreements"
+    },
+    "/userSettings/{userId}": {
+      "schema": { "$ref": "#/entities/UserSettings" },
+      "description": "Stores per-user Agreement department, service, and required-field settings"
+    }
+  }
+}

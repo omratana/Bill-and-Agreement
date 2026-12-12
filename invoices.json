@@ -1,0 +1,301 @@
+[
+  {
+    "invoiceNumber": "INV-00388758",
+    "date": "2026-04-23",
+    "patientName": "ស៊ា ឡេង",
+    "patientId": "MOHSPRH000006485",
+    "gender": "Masculin",
+    "age": 55,
+    "doctor": "",
+    "doctorExt": "",
+    "totalAmount": 15,
+    "items": [
+      {
+        "id": "fetched-INV-00388758",
+        "service": "ផ្នែកពិគ្រោះជំងឺបញ្ជូន ( ទូទៅ និងឯកទេស )",
+        "prestation": "វ៉ាក់សាំងសត្វខាំ",
+        "priceUsd": 0,
+        "quantity": 1,
+        "unit": ""
+      }
+    ],
+    "cashier": "OM RATANA",
+    "paymentType": "មូលនិធិ"
+  },
+  {
+    "invoiceNumber": "INV-00727448",
+    "date": "2026-04-23",
+    "patientName": "ប៉ុក វិទ្យា",
+    "patientId": "MOHSPRH000013648",
+    "gender": "Masculin",
+    "age": 19,
+    "doctor": "សុខ សម្ផស្ស",
+    "doctorExt": "",
+    "totalAmount": 100,
+    "items": [
+      {
+        "id": "fetched-INV-00727448",
+        "service": "ផ្នែកអេកូសាស្ត្រ/ផ្នែកវិទ្យាសាស្ត្រ/ស្កែន",
+        "prestation": "CT-SCAN-OUT",
+        "priceUsd": 0,
+        "quantity": 1,
+        "unit": ""
+      }
+    ],
+    "cashier": "OM RATANA",
+    "paymentType": "បង់ពេញថ្លៃ"
+  },
+  {
+    "invoiceNumber": "INV-00779856",
+    "date": "2026-04-24",
+    "patientName": "ផាត នីសា",
+    "patientId": "MOHSPRH000001465",
+    "gender": "Masculin",
+    "age": 0,
+    "doctor": "",
+    "doctorExt": "",
+    "totalAmount": 100,
+    "items": [
+      {
+        "id": "fetched-INV-00779856",
+        "service": "ផ្នែកជំងឺមាត់ធ្មេញ",
+        "prestation": "កក់ធ្មេញ",
+        "priceUsd": 0,
+        "quantity": 1,
+        "unit": ""
+      }
+    ],
+    "cashier": "OM RATANA",
+    "paymentType": "បង់ពេញថ្លៃ"
+  },
+  {
+    "invoiceNumber": "INV-00283373",
+    "date": "2026-04-24",
+    "patientName": "សាន ភក្តី",
+    "patientId": "MOHSPRH000003579",
+    "gender": "Masculin",
+    "age": 35,
+    "doctor": "",
+    "doctorExt": "",
+    "totalAmount": 510,
+    "items": [
+      {
+        "id": "fetched-INV-00283373",
+        "service": "ផ្នែកជំងឺមាត់ធ្មេញ",
+        "prestation": "កក់ធ្មេញ",
+        "priceUsd": 0,
+        "quantity": 1,
+        "unit": ""
+      }
+    ],
+    "cashier": "OM RATANA",
+    "paymentType": "បង់ពេញថ្លៃ"
+  },
+  {
+    "invoiceNumber": "INV-00699998",
+    "date": "2026-04-24",
+    "patientName": "គង់ វាសនា",
+    "patientId": "MOHSPRH00000645",
+    "gender": "Masculin",
+    "age": 38,
+    "doctor": "គាត ចាន់សកល",
+    "doctorExt": "CE",
+    "totalAmount": 100,
+    "items": [
+      {
+        "id": "fetched-INV-00699998",
+        "service": "ផ្នែកអេកូសាស្ត្រ/ផ្នែកវិទ្យាសាស្ត្រ/ស្កែន",
+        "prestation": "CT-SCAN IN",
+        "priceUsd": 0,
+        "quantity": 1,
+        "unit": ""
+      }
+    ],
+    "cashier": "OM RATANA",
+    "paymentType": "បសស"
+  },
+  {
+    "invoiceNumber": "INV-00854752",
+    "date": "2026-04-24",
+    "patientName": "សាវី ចិន្តា",
+    "patientId": "MOHSPRH000003651",
+    "gender": "Féminin",
+    "age": 13,
+    "doctor": "",
+    "doctorExt": "",
+    "totalAmount": 15,
+    "items": [
+      {
+        "id": "fetched-INV-00854752",
+        "service": "ផ្នែកពិគ្រោះជំងឺបញ្ជូន ( ទូទៅ និងឯកទេស )",
+        "prestation": "ចាក់វ៉ាក់សាំងសត្វខាំ",
+        "priceUsd": 0,
+        "quantity": 1,
+        "unit": ""
+      }
+    ],
+    "cashier": "OM RATANA",
+    "paymentType": "លើកលែង"
+  },
+  {
+    "invoiceNumber": "INV-00438383",
+    "date": "2026-04-25",
+    "patientName": "ភាគ វិឡា",
+    "patientId": "MOHSPRH000008632",
+    "gender": "Féminin",
+    "age": 15,
+    "doctor": "",
+    "doctorExt": "",
+    "totalAmount": 15,
+    "items": [
+      {
+        "id": "fetched-INV-00438383",
+        "service": "ផ្នែកពិគ្រោះជំងឺបញ្ជូន ( ទូទៅ និងឯកទេស )",
+        "prestation": "ចាក់វ៉ាក់សាំងសត្វខាំ",
+        "priceUsd": 0,
+        "quantity": 1,
+        "unit": ""
+      }
+    ],
+    "cashier": "OM RATANA",
+    "paymentType": "បសស"
+  },
+  {
+    "invoiceNumber": "INV-00987727",
+    "date": "2026-04-21",
+    "patientName": "ស៊ា ណន",
+    "patientId": "MOHSPRH000009462",
+    "gender": "Féminin",
+    "age": 45,
+    "doctor": "យិន ចាន់ត្រី",
+    "doctorExt": "CE",
+    "totalAmount": 100,
+    "items": [
+      {
+        "id": "fetched-INV-00987727",
+        "service": "ផ្នែកអេកូសាស្ត្រ/ផ្នែកវិទ្យាសាស្ត្រ/ស្កែន",
+        "prestation": "CT-SCAN IN",
+        "priceUsd": 0,
+        "quantity": 1,
+        "unit": ""
+      }
+    ],
+    "cashier": "OM RATANA",
+    "paymentType": "បង់ពេញថ្លៃ"
+  },
+  {
+    "invoiceNumber": "INV-00796741",
+    "date": "2026-04-23",
+    "patientName": "ជា វាសនា",
+    "patientId": "MOHSPRH000005026",
+    "gender": "Masculin",
+    "age": 47,
+    "doctor": "",
+    "doctorExt": "",
+    "totalAmount": 110,
+    "items": [
+      {
+        "id": "fetched-INV-00796741",
+        "service": "ផ្នែកអេកូសាស្ត្រ/ផ្នែកវិទ្យាសាស្ត្រ/ស្កែន",
+        "prestation": "CT-SCAN-OUT",
+        "priceUsd": 0,
+        "quantity": 1,
+        "unit": ""
+      }
+    ],
+    "cashier": "OM RATANA",
+    "paymentType": "បង់ពេញថ្លៃ"
+  },
+  {
+    "invoiceNumber": "INV-00855876",
+    "date": "2026-04-24",
+    "patientName": "ផល ធារ៉ូ",
+    "patientId": "MOHSPRH0000004753",
+    "gender": "Masculin",
+    "age": 0,
+    "doctor": "យន់ សេង",
+    "doctorExt": "REA",
+    "totalAmount": 100,
+    "items": [
+      {
+        "id": "fetched-INV-00855876",
+        "service": "ផ្នែកអេកូសាស្ត្រ/ផ្នែកវិទ្យាសាស្ត្រ/ស្កែន",
+        "prestation": "CT-SCAN IN",
+        "priceUsd": 0,
+        "quantity": 1,
+        "unit": ""
+      }
+    ],
+    "cashier": "OM RATANA",
+    "paymentType": "បង់ពេញថ្លៃ"
+  },
+  {
+    "invoiceNumber": "INV-00326129",
+    "date": "2026-04-24",
+    "patientName": "John Ken.H",
+    "patientId": "MOHSPRH000004825",
+    "gender": "Masculin",
+    "age": 55,
+    "doctor": "គឹម ដុល្លា",
+    "doctorExt": "CH",
+    "totalAmount": 130,
+    "items": [
+      {
+        "id": "fetched-INV-00326129",
+        "service": "ផ្នែកអេកូសាស្ត្រ/ផ្នែកវិទ្យាសាស្ត្រ/ស្កែន",
+        "prestation": "CT-SCAN-FOREIGNER",
+        "priceUsd": 0,
+        "quantity": 1,
+        "unit": ""
+      }
+    ],
+    "cashier": "OM RATANA",
+    "paymentType": "បង់ពេញថ្លៃ"
+  },
+  {
+    "invoiceNumber": "INV-00739879",
+    "date": "2026-04-24",
+    "patientName": "លីន សោភា",
+    "patientId": "MOHSPRH000002549",
+    "gender": "Féminin",
+    "age": 22,
+    "doctor": "",
+    "doctorExt": "",
+    "totalAmount": 15,
+    "items": [
+      {
+        "id": "fetched-INV-00739879",
+        "service": "ផ្នែកពិគ្រោះជំងឺបញ្ជូន ( ទូទៅ និងឯកទេស )",
+        "prestation": "ចាក់វ៉ាក់សាំងសត្វខាំ",
+        "priceUsd": 0,
+        "quantity": 1,
+        "unit": ""
+      }
+    ],
+    "cashier": "OM RATANA",
+    "paymentType": "មូលនិធិ"
+  },
+  {
+    "invoiceNumber": "INV-00420414",
+    "date": "2026-04-24",
+    "patientName": "ឈឹម តុលា",
+    "patientId": "MOHSPRH000000376",
+    "gender": "Masculin",
+    "age": 0,
+    "doctor": "",
+    "doctorExt": "",
+    "totalAmount": 20,
+    "items": [
+      {
+        "id": "fetched-INV-00420414",
+        "service": "ផ្នែកជំងឺមាត់ធ្មេញ",
+        "prestation": "CT-SCAN ធ្មេញ",
+        "priceUsd": 0,
+        "quantity": 1,
+        "unit": ""
+      }
+    ],
+    "cashier": "OM RATANA",
+    "paymentType": "បង់ពេញថ្លៃ"
+  }
+]

@@ -1,0 +1,882 @@
+{
+  "users": [
+    {
+      "isPremium": false,
+      "username": "om_ratana",
+      "permissions": {
+        "canAccessSettings": true,
+        "canEdit": true,
+        "canAccessLayout": false,
+        "canDelete": true,
+        "canAccessReporting": true,
+        "canAccessUsers": false,
+        "canSettle": false
+      },
+      "id": "1",
+      "role": "Cashier",
+      "password": "123",
+      "name": "OM RATANA"
+    },
+    {
+      "name": "MORM MAKARA",
+      "password": "123",
+      "id": "2",
+      "role": "Cashier",
+      "isPremium": false,
+      "username": "morm_makara",
+      "permissions": {
+        "canSettle": false,
+        "canAccessUsers": true,
+        "canAccessSettings": true,
+        "canEdit": true,
+        "canAccessLayout": false,
+        "canDelete": true,
+        "canAccessReporting": true
+      }
+    },
+    {
+      "username": "dong_ty",
+      "permissions": {
+        "canEdit": true,
+        "canDelete": true,
+        "canSettle": false
+      },
+      "id": "3",
+      "role": "Cashier",
+      "name": "DONG TY",
+      "password": "123"
+    },
+    {
+      "name": "KIM VOUCH",
+      "password": "123",
+      "permissions": {
+        "canAccessRawAudit": true,
+        "canDelete": true,
+        "canAccessReporting": true,
+        "canAccessLayout": false,
+        "canEdit": true,
+        "canAccessSettings": false,
+        "canSettle": true,
+        "canAccessUsers": false
+      },
+      "username": "kim_vouch",
+      "id": "4",
+      "role": "Editor"
+    },
+    {
+      "role": "Cashier",
+      "id": "5",
+      "permissions": {
+        "canAccessUsers": false,
+        "canSettle": false,
+        "canAccessReporting": true,
+        "canDelete": true,
+        "canEdit": true,
+        "canAccessSettings": false,
+        "canAccessLayout": false
+      },
+      "username": "ou_sokha",
+      "name": "OU SOKHA",
+      "password": "123"
+    },
+    {
+      "permissions": {
+        "canAccessUsers": false,
+        "canSettle": false,
+        "canEdit": true,
+        "canAccessSettings": false,
+        "canAccessLayout": false,
+        "canDelete": true,
+        "canAccessReporting": true
+      },
+      "username": "bao_borey",
+      "role": "Cashier",
+      "id": "6",
+      "password": "123",
+      "name": "BAO BOREY"
+    },
+    {
+      "password": "123",
+      "name": "KHOEM VITOU",
+      "id": "7",
+      "role": "Cashier",
+      "permissions": {
+        "canEdit": true,
+        "canAccessSettings": false,
+        "canAccessLayout": false,
+        "canDelete": true,
+        "canAccessReporting": true,
+        "canSettle": false,
+        "canAccessUsers": false
+      },
+      "username": "khoem_vitou"
+    },
+    {
+      "id": "8",
+      "role": "Cashier",
+      "permissions": {
+        "canAccessUsers": false,
+        "canSettle": false,
+        "canAccessLayout": false,
+        "canAccessSettings": false,
+        "canEdit": true,
+        "canDelete": true,
+        "canAccessReporting": true
+      },
+      "username": "kan_sokpheap",
+      "password": "123",
+      "name": "KAN SOKPHEAP"
+    },
+    {
+      "name": "Admin",
+      "password": "1212",
+      "role": "Administrator",
+      "id": "u_1778912483982",
+      "username": "Admin",
+      "permissions": {
+        "canEdit": true,
+        "canDelete": true,
+        "canSettle": true,
+        "canAccessLayout": true,
+        "canAccessUsers": true,
+        "canAccessSettings": true,
+        "canAccessReporting": true,
+        "canAccessRawAudit": true
+      }
+    }
+  ],
+  "services": [
+    {
+      "prestations": [
+        {
+          "priceUsd": 15,
+          "id": "p1",
+          "name": "វ៉ាក់សាំងសត្វខាំ"
+        }
+      ],
+      "id": "s1",
+      "name": "ផ្នែកពិគ្រោះជំងឺក្រៅ ( វ៉ាក់សាំង)"
+    },
+    {
+      "prestations": [
+        {
+          "name": "CT-SCAN IN",
+          "id": "p2",
+          "priceUsd": 100
+        },
+        {
+          "name": "CT-SCAN-OUT",
+          "id": "p3",
+          "priceUsd": 110
+        },
+        {
+          "priceUsd": 130,
+          "id": "p4",
+          "name": "CT-SCAN-FOREIGNER"
+        }
+      ],
+      "name": "ផ្នែកអេកូសាស្ត្រ/ផ្នែកវិទ្យុសាស្ត្រ/ស្កែន",
+      "id": "s2"
+    },
+    {
+      "prestations": [
+        {
+          "priceUsd": 40,
+          "id": "qfe62yent",
+          "name": "បន្ទប់ពិសេសសំរាប់ជំងឺ១នាក់ (ផ្នែកសម្ភពនិងរោគស្រ្តី)"
+        },
+        {
+          "name": "បន្ទប់ពិសេសសំរាប់ជំងឺ២នាក់ (ផ្នែកសម្ភពនិងរោគស្រ្តី)",
+          "id": "n0s1sg0ri",
+          "priceUsd": 25
+        },
+        {
+          "name": "បន្ទប់ពិសេសសំរាប់ជំងឺ១នាក់ (ផ្នែកកុមារ)",
+          "id": "89phyco8r",
+          "priceUsd": 40
+        },
+        {
+          "name": "បន្ទប់ពិសេសសំរាប់ជំងឺ១នាក់ (ផ្នែកវះកាត់)",
+          "id": "7ke7lhhof",
+          "priceUsd": 40
+        },
+        {
+          "name": "បន្ទប់ពិសេសសំរាប់ជំងឺ១នាក់ (ផ្នែកជំងឺទូទៅ)",
+          "id": "jsoe142yb",
+          "priceUsd": 40
+        },
+        {
+          "priceUsd": 25,
+          "id": "4foo7ijyj",
+          "name": "បន្ទប់ពិសេសសំរាប់ជំងឺ២នាក់ (ផ្នែកជំងឺទូទៅ)"
+        },
+        {
+          "priceUsd": 40,
+          "id": "rjbk5jz6s",
+          "name": "បន្ទប់ពិសេសសំរាប់ជំងឺ១នាក់ (ផ្នែកសង្គ្រោះបន្ទាន់)"
+        },
+        {
+          "id": "3u7oy4cha",
+          "priceUsd": 25,
+          "name": "បន្ទប់ពិសេសសំរាប់ជំងឺ២នាក់ (ផ្នែកសង្គ្រោះបន្ទាន់)"
+        }
+      ],
+      "id": "0kdvp56q3",
+      "name": "បន្ទប់ពិសេស"
+    },
+    {
+      "name": "ផ្នែកព្យាបាលជំងឺមាត់ធ្មេញ",
+      "id": "u5ap5ov81",
+      "prestations": [
+        {
+          "id": "qfnrz14a2",
+          "priceUsd": 20,
+          "name": "ស្កែនធ្មេញ"
+        },
+        {
+          "id": "nwqirye05",
+          "priceUsd": 0,
+          "name": "កក់ធ្មេញ"
+        },
+        {
+          "id": "b6nnsznwk",
+          "priceUsd": 0,
+          "name": "សេវាដាក់ធ្មេញ"
+        }
+      ]
+    },
+    {
+      "prestations": [
+        {
+          "id": "63bys3myf",
+          "name": "ICU",
+          "priceUsd": 0
+        },
+        {
+          "priceUsd": 50,
+          "id": "83lulm7xg",
+          "name": "Rea VIP"
+        }
+      ],
+      "name": "Emergency Case",
+      "id": "woxbetzfr"
+    },
+    {
+      "name": "វះកាត់ដាក់ដែក",
+      "id": "rpl2dzkpj",
+      "prestations": [
+        {
+          "id": "zriv8xxj2",
+          "name": "វះកាត់ (ដាក់ដែកធម្មតា)",
+          "priceUsd": 100
+        },
+        {
+          "id": "vkt_num_1779246928596_0",
+          "priceUsd": 400,
+          "name": "1 វះកាត់ការភ្ជាប់សន្លាក់"
+        },
+        {
+          "id": "vkt_num_1779246928596_1",
+          "name": "2 វះបន្ទួរសម្ពាធសាច់ដុំ",
+          "priceUsd": 300
+        },
+        {
+          "id": "vkt_num_1779246928596_2",
+          "name": "3 វះកាត់លាងសំអាតរបួសបើកមុខ",
+          "priceUsd": 300
+        },
+        {
+          "id": "vkt_num_1779246928596_3",
+          "priceUsd": 350,
+          "name": "4 វះកាត់ដោយដាក់ដែកនៅខាងក្រៅ"
+        },
+        {
+          "id": "vkt_num_1779246928596_4",
+          "priceUsd": 300,
+          "name": "5 វះដកដែកដោយប្រើថ្នាំសណ្ដំ ឬសន្លប់"
+        },
+        {
+          "name": "6 វះដកដែកដោយប្រើថ្នាំស្ពឹក",
+          "id": "vkt_num_1779246928596_5",
+          "priceUsd": 250
+        },
+        {
+          "name": "7 វះកាត់យកសន្លាក់ឆ្អឹងស្លាបប្រចៀវ និងដើមដៃ",
+          "id": "vkt_num_1779246928596_6",
+          "priceUsd": 500
+        },
+        {
+          "id": "vkt_num_1779246928596_7",
+          "name": "8 វះកាត់យកសន្លាក់ឆ្អឹងត្រគៀក និងភ្លៅ",
+          "priceUsd": 500
+        },
+        {
+          "priceUsd": 300,
+          "id": "vkt_num_1779246928596_8",
+          "name": "9 វះកាត់ឆ្អឹងម្រាមដៃឬជើង"
+        },
+        {
+          "id": "vkt_num_1779246928596_9",
+          "priceUsd": 350,
+          "name": "10 កាត់ឆ្អឹងតាមបច្ចេកទេស Lisfranc, chopart, syme"
+        },
+        {
+          "priceUsd": 300,
+          "id": "vkt_num_1779246928596_10",
+          "name": "11 កាត់ឆ្អឹងដើមដៃ ឬកំភួនដៃ"
+        },
+        {
+          "name": "12 កាត់ឆ្អឹងត្រឹមភ្លៅ",
+          "id": "vkt_num_1779246928596_11",
+          "priceUsd": 400
+        },
+        {
+          "id": "vkt_num_1779246928596_12",
+          "name": "13 កាត់ឆ្អឹងត្រឹមកំភួនជើង",
+          "priceUsd": 350
+        },
+        {
+          "id": "vkt_num_1779246928596_13",
+          "name": "14 វះកាត់មហារីកឆ្អឹង (ករណីធំ)",
+          "priceUsd": 400
+        },
+        {
+          "id": "vkt_num_1779246928596_14",
+          "priceUsd": 350,
+          "name": "15 វះកាត់មហារីកឆ្អឹង (ករណីមធ្យម)"
+        },
+        {
+          "id": "vkt_num_1779246928596_15",
+          "name": "16 វះកាត់យកកោសិកាមហារីកឆ្អឹងចេញ",
+          "priceUsd": 300
+        },
+        {
+          "priceUsd": 250,
+          "id": "vkt_num_1779246928596_16",
+          "name": "17 ច្រឹបឆ្អឹងដើម្បីពិនិត្យរកកោសិកាមហារីក"
+        },
+        {
+          "id": "vkt_num_1779246928596_17",
+          "name": "18 វះកាត់ភ្ជាប់សន្លាក់ (ត្រគៀក ជង្គង់ កជើង ស្មា ...)",
+          "priceUsd": 400
+        },
+        {
+          "id": "vkt_num_1779246928596_18",
+          "priceUsd": 350,
+          "name": "19 វះកាត់កែសម្រួលឆ្អឹងវៀច (កំភួនដៃ ដើមដៃ)"
+        },
+        {
+          "priceUsd": 400,
+          "id": "vkt_num_1779246928596_19",
+          "name": "20 វះកាត់កែសម្រួលឆ្អឹងវៀច (កំភួនជើង)"
+        },
+        {
+          "id": "vkt_num_1779246928596_20",
+          "name": "21 វះកាត់កែសម្រួលឆ្អឹងវៀច (ភ្លៅ)",
+          "priceUsd": 450
+        },
+        {
+          "name": "22 វះកាត់ប្តូរសន្លាក់ (កែងដៃ ស្មា ជង្គង់ កជើង)",
+          "id": "vkt_num_1779246928596_21",
+          "priceUsd": 500
+        },
+        {
+          "id": "vkt_num_1779246928596_22",
+          "priceUsd": 450,
+          "name": "23 វះកាត់ប្តូរក្បាលឆ្អឹងភ្លៅ (ប្រើ Moore)"
+        },
+        {
+          "id": "vkt_num_1779246928596_23",
+          "name": "24A វះកាត់ប្តូរក្បាលឆ្អឹងភ្លៅ (ទាំងស្រុង) (CH)",
+          "priceUsd": 1250
+        },
+        {
+          "id": "vkt_num_1779246928596_24",
+          "name": "24B វះកាត់ប្តូរក្បាលឆ្អឹងភ្លៅ (ទាំងស្រុង) (IND)",
+          "priceUsd": 500
+        },
+        {
+          "name": "25 វះកាត់ឆ្អឹងត្រគៀកទាំងស្រុង",
+          "id": "vkt_num_1779246928596_25",
+          "priceUsd": 1750
+        },
+        {
+          "id": "vkt_num_1779246928596_26",
+          "priceUsd": 2500,
+          "name": "26 វះកាត់ប្តូរសន្លាក់ជង្គង់ទាំងស្រុង"
+        },
+        {
+          "priceUsd": 350,
+          "id": "vkt_num_1779246928596_27",
+          "name": "27 ចោះលាងសំអាតសន្លាក់ជង្គង់"
+        },
+        {
+          "id": "vkt_num_1779246928596_28",
+          "name": "28 តសរសៃពួរ (កដៃ កជើង) តិចជាងឬស្មើបីសរសៃ",
+          "priceUsd": 350
+        },
+        {
+          "id": "vkt_num_1779246928596_29",
+          "priceUsd": 400,
+          "name": "29 តសរសៃពួរ (កដៃ កជើង) ច្រើនជាងឬស្មើបួនសរសៃ"
+        },
+        {
+          "id": "vkt_num_1779246928596_30",
+          "name": "30 តសរសៃពួរ កែងជើង",
+          "priceUsd": 450
+        },
+        {
+          "name": "31 វះកាត់បាក់កឆ្អឹងស្លាបប្រជៀវ",
+          "id": "vkt_num_1779246928596_31",
+          "priceUsd": 500
+        },
+        {
+          "priceUsd": 400,
+          "id": "vkt_num_1779246928596_32",
+          "name": "32 វះកាត់បាក់ឆ្អឹងស្លាបប្រជៀវ (កន្លែងផ្សេងៗ)"
+        },
+        {
+          "priceUsd": 300,
+          "id": "vkt_num_1779246928596_33",
+          "name": "33 វះកាត់បាក់ឆ្អឹងដងកាំបិត (ប្រើ Broche)"
+        },
+        {
+          "id": "vkt_num_1779246928596_34",
+          "name": "34 វះកាត់បាក់ឆ្អឹងដងកាំបិត (ប្រើ Plaque)",
+          "priceUsd": 350
+        },
+        {
+          "name": "35 វះកាត់ភ្លាត់ឆ្អឹងស្មា (បច្ចេកទេស Haubanage)",
+          "id": "vkt_num_1779246928596_35",
+          "priceUsd": 350
+        },
+        {
+          "id": "vkt_num_1779246928596_36",
+          "name": "36 វះកាត់ភ្លាត់ឆ្អឹងស្មា (ប្រើវីស ឬសរសៃសិប្បនិម្មិត)",
+          "priceUsd": 400
+        },
+        {
+          "id": "vkt_num_1779246928596_37",
+          "name": "37 វះកាត់បាក់ក្បាលឆ្អឹងដើមដៃធម្មតា",
+          "priceUsd": 400
+        },
+        {
+          "id": "vkt_num_1779246928596_38",
+          "name": "38 វះកាត់បាក់ក្បាលឆ្អឹងដើមដៃស្មុគស្មាញ",
+          "priceUsd": 450
+        },
+        {
+          "id": "vkt_num_1779246928596_39",
+          "name": "39 វះកាត់បាក់ដើមឆ្អឹងកំភួនដៃធម្មតា",
+          "priceUsd": 400
+        },
+        {
+          "name": "40 វះកាត់បាក់ដើមឆ្អឹងកំភួនដៃស្មុគស្មាញ",
+          "id": "vkt_num_1779246928596_40",
+          "priceUsd": 450
+        },
+        {
+          "id": "vkt_num_1779246928596_41",
+          "name": "41 វះកាត់បាក់តួឆ្អឹងកំភួនដៃធម្មតា",
+          "priceUsd": 300
+        },
+        {
+          "id": "vkt_num_1779246928596_42",
+          "name": "42 វះកាត់បាក់តួឆ្អឹងកំភួនដៃស្មុគស្មាញ",
+          "priceUsd": 400
+        },
+        {
+          "name": "43 វះកាត់បាក់ចុងឆ្អឹងកំភួនដៃធម្មតា",
+          "id": "vkt_num_1779246928596_43",
+          "priceUsd": 350
+        },
+        {
+          "id": "vkt_num_1779246928596_44",
+          "name": "44 វះកាត់បាក់ចុងឆ្អឹងកំភួនដៃស្មុគស្មាញ",
+          "priceUsd": 450
+        },
+        {
+          "id": "vkt_num_1779246928596_45",
+          "name": "45 វះកាត់បាក់ឆ្អឹងកែងដៃ",
+          "priceUsd": 450
+        },
+        {
+          "id": "vkt_num_1779246928596_46",
+          "name": "46 វះកាត់បាក់ក្បាលឆ្អឹង Radius (ប្រើវីស ឬដែកបន្ទះ)",
+          "priceUsd": 350
+        },
+        {
+          "id": "vkt_num_1779246928596_47",
+          "priceUsd": 450,
+          "name": "47 វះកាត់ប្ដូរក្បាលឆ្អឹង Radius"
+        },
+        {
+          "priceUsd": 300,
+          "id": "vkt_num_1779246928596_48",
+          "name": "48 វះកាត់ដកក្បាលឆ្អឹង Radius"
+        },
+        {
+          "id": "vkt_num_1779246928596_49",
+          "priceUsd": 300,
+          "name": "49 វះកាត់បាក់ឆ្អឹងកែងដៃធម្មតា"
+        },
+        {
+          "id": "vkt_num_1779246928596_50",
+          "name": "50 វះកាត់បាក់ឆ្អឹងកែងដៃស្មុគស្មាញ",
+          "priceUsd": 350
+        },
+        {
+          "priceUsd": 300,
+          "id": "vkt_num_1779246928596_51",
+          "name": "51 វះកាត់បាក់ឆ្អឹងដើមដៃធម្មតា (ឆ្អឹងមួយ)"
+        },
+        {
+          "priceUsd": 350,
+          "id": "vkt_num_1779246928596_52",
+          "name": "52 វះកាត់បាក់ឆ្អឹងដើមដៃស្មុគស្មាញ (ឆ្អឹងមួយ)"
+        },
+        {
+          "name": "53 វះកាត់បាក់ឆ្អឹងដើមដៃធម្មតា (ឆ្អឹងពីរ)",
+          "id": "vkt_num_1779246928596_53",
+          "priceUsd": 350
+        },
+        {
+          "priceUsd": 400,
+          "id": "vkt_num_1779246928596_54",
+          "name": "54 វះកាត់បាក់ឆ្អឹងដើមដៃស្មុគស្មាញ (ឆ្អឹងពីរ)"
+        },
+        {
+          "id": "vkt_num_1779246928596_55",
+          "name": "55 វះកាត់បាក់ចុងឆ្អឹងដើមដៃ (ប្រើ Broches)",
+          "priceUsd": 300
+        },
+        {
+          "id": "vkt_num_1779246928596_56",
+          "name": "56 វះកាត់បាក់ចុងឆ្អឹងដើមដៃ (ប្រើPlaque)",
+          "priceUsd": 350
+        },
+        {
+          "id": "vkt_num_1779246928596_57",
+          "priceUsd": 300,
+          "name": "57 វះកាត់បាក់ឆ្អឹងកដៃ (ប្រើវីស ឬ Broches)"
+        },
+        {
+          "name": "58 វះកាត់បាក់ឆ្អឹងប្រអប់ដៃ ឬម្រាមដៃមួយ (ប្រើ Broches)",
+          "id": "vkt_num_1779246928596_58",
+          "priceUsd": 250
+        },
+        {
+          "priceUsd": 300,
+          "id": "vkt_num_1779246928596_59",
+          "name": "59 វះកាត់បាក់ឆ្អឹងប្រអប់ដៃ ឬម្រាមដៃមួយ (ប្រើ Plaque)"
+        },
+        {
+          "id": "vkt_num_1779246928596_60",
+          "name": "60 វះកាត់បាក់ឆ្អឹងប្រអប់ដៃ ឬម្រាមដៃច្រើន (ប្រើ Broches)",
+          "priceUsd": 300
+        },
+        {
+          "priceUsd": 400,
+          "id": "vkt_num_1779246928596_61",
+          "name": "61 វះកាត់បាក់ឆ្អឹងប្រអប់ដៃ ឬម្រាមដៃច្រើន (ប្រើPlaque)"
+        },
+        {
+          "id": "vkt_num_1779246928596_62",
+          "priceUsd": 550,
+          "name": "62 វះកាត់បាក់ឆ្អឹងអាងត្រគៀក"
+        },
+        {
+          "priceUsd": 550,
+          "id": "vkt_num_1779246928596_63",
+          "name": "63 វះកាត់បាក់ឆ្អឹង ឬភ្លាត់សន្លាក់ចង្កេះ និង ត្រគៀក"
+        },
+        {
+          "id": "vkt_num_1779246928596_64",
+          "name": "64 វះកាត់បាក់ល្អាងត្រគៀកផ្នែកខាងមុខ",
+          "priceUsd": 500
+        },
+        {
+          "priceUsd": 500,
+          "id": "vkt_num_1779246928596_65",
+          "name": "65 វះកាត់បាក់ឆ្អឹងផាលត្រគៀក"
+        },
+        {
+          "id": "vkt_num_1779246928596_66",
+          "priceUsd": 400,
+          "name": "66 វះកាត់បាក់កឆ្អឹងភ្លៅ (ប្រើវីស)"
+        },
+        {
+          "priceUsd": 450,
+          "id": "vkt_num_1779246928596_67",
+          "name": "67 វះកាត់បែកក្បាលឆ្អឹងភ្លៅ (ប្រើវីស)"
+        },
+        {
+          "id": "vkt_num_1779246928596_68",
+          "name": "68 វះកាត់បាក់ដើមឆ្អឹងភ្លៅធម្មតា",
+          "priceUsd": 950
+        },
+        {
+          "id": "vkt_num_1779246928596_69",
+          "priceUsd": 1000,
+          "name": "69 វះកាត់បាក់ដើមឆ្អឹងភ្លៅស្មុគស្មាញ"
+        },
+        {
+          "id": "vkt_num_1779246928596_70",
+          "name": "70 វះកាត់បាក់តួឆ្អឹងភ្លៅធម្មតា",
+          "priceUsd": 350
+        },
+        {
+          "name": "71 វះកាត់បាក់តួឆ្អឹងភ្លៅស្មុគស្មាញ",
+          "id": "vkt_num_1779246928596_71",
+          "priceUsd": 450
+        },
+        {
+          "id": "vkt_num_1779246928596_72",
+          "name": "72 វះកាត់បាក់ចុងឆ្អឹងភ្លៅធម្មតា",
+          "priceUsd": 400
+        },
+        {
+          "id": "vkt_num_1779246928596_73",
+          "name": "73 វះកាត់បាក់ចុងឆ្អឹងភ្លៅស្មុគស្មាញ)",
+          "priceUsd": 500
+        },
+        {
+          "priceUsd": 300,
+          "id": "vkt_num_1779246928596_74",
+          "name": "74 វះកាត់បាក់ឆ្អឹងអង្គុញធម្មតា"
+        },
+        {
+          "id": "vkt_num_1779246928596_75",
+          "priceUsd": 350,
+          "name": "75 វះកាត់បាក់ឆ្អឹងអង្គុញស្មុគស្មាញ"
+        },
+        {
+          "name": "76 តសរសៃពួរជង្គង់ខាងមុខ (វះបើក)",
+          "id": "vkt_num_1779246928596_76",
+          "priceUsd": 1500
+        },
+        {
+          "id": "vkt_num_1779246928596_77",
+          "name": "77 តសរសៃពួរជង្គង់ខាងមុខ (ចោះតូច)",
+          "priceUsd": 2000
+        },
+        {
+          "name": "78 តសរសៃពួរជង្គង់ខាងក្រោយ",
+          "id": "vkt_num_1779246928596_78",
+          "priceUsd": 2000
+        },
+        {
+          "name": "79 វះកាត់បាក់តួឆ្អឹងស្មងជើងធម្មតា",
+          "id": "vkt_num_1779246928596_79",
+          "priceUsd": 300
+        },
+        {
+          "id": "vkt_num_1779246928596_80",
+          "name": "80 វះកាត់បាក់តួឆ្អឹងស្មងជើងស្មុគស្មាញ",
+          "priceUsd": 350
+        },
+        {
+          "name": "81 វះកាត់បាក់ដើមឆ្អឹងស្មងជើងធម្មតា",
+          "id": "vkt_num_1779246928596_81",
+          "priceUsd": 350
+        },
+        {
+          "priceUsd": 450,
+          "id": "vkt_num_1779246928596_82",
+          "name": "82 វះកាត់បាក់ដើមឆ្អឹងស្មងជើងស្មុគស្មាញ"
+        },
+        {
+          "priceUsd": 350,
+          "id": "vkt_num_1779246928596_83",
+          "name": "83 វះកាត់បាក់តួឆ្អឹងស្មងជើងទាំងពីរធម្មតា"
+        },
+        {
+          "name": "84 វះកាត់បាក់តួឆ្អឹងស្មងជើងទាំងពីរស្មុគស្មាញ",
+          "id": "vkt_num_1779246928596_84",
+          "priceUsd": 450
+        },
+        {
+          "name": "85 វះកាត់បែកឆ្អឹងភ្នែកគោល (មួយ)",
+          "id": "vkt_num_1779246928596_85",
+          "priceUsd": 300
+        },
+        {
+          "priceUsd": 350,
+          "id": "vkt_num_1779246928596_86",
+          "name": "86 វះកាត់បែកឆ្អឹងភ្នែកគោល(ទាំងពីរ)"
+        },
+        {
+          "id": "vkt_num_1779246928596_87",
+          "name": "87 វះកាត់បែកឆ្អឹងកែងជើង (ប្រើ Broche)",
+          "priceUsd": 300
+        },
+        {
+          "id": "vkt_num_1779246928596_88",
+          "name": "88 វះកាត់បែកឆ្អឹងកែងជើង (ប្រើដែកបន្ទះ)",
+          "priceUsd": 400
+        },
+        {
+          "id": "vkt_num_1779246928596_89",
+          "priceUsd": 400,
+          "name": "89 វះកាត់បែកឆ្អឹងកជើង (Astragale)"
+        },
+        {
+          "id": "vkt_num_1779246928596_90",
+          "name": "90 វះកាត់បែកឆ្អឹងប្រអប់ជើង (តួកណ្ដាល និងម្រាមជើងដោយប្រើ Broche)",
+          "priceUsd": 300
+        },
+        {
+          "id": "vkt_num_1779246928596_91",
+          "name": "91 វះកាត់បែកឆ្អឹងប្រអប់ជើង (តួកណ្ដាល និងម្រាមជើងដោយប្រើដែកបន្ទះ)",
+          "priceUsd": 400
+        },
+        {
+          "name": "92 វះកាត់បែកឆ្អឹងប្រអប់ជើង (ឆ្អឹងTarses)",
+          "id": "vkt_num_1779246928596_92",
+          "priceUsd": 350
+        },
+        {
+          "id": "vkt_num_1779246928596_93",
+          "name": "93 វះកាត់ឆ្អឹងបន្លា(ជង្គង់ កែងជើង អង្គុញ)",
+          "priceUsd": 300
+        },
+        {
+          "id": "vkt_num_1779246928596_94",
+          "name": "94 វះបន្ធូរការគៀបសរសៃពួរនៅកដៃដោយប្រើថ្នាំសន្លប់",
+          "priceUsd": 300
+        },
+        {
+          "name": "95 វះបន្ធូរការគៀបសរសៃពួរម្រាមដៃដោយថ្នាំសន្លប់",
+          "id": "vkt_num_1779246928596_95",
+          "priceUsd": 300
+        },
+        {
+          "id": "vkt_num_1779246928596_96",
+          "name": "96 វះបន្ធូរការគៀបសរសៃវិញ្ញាណកដៃដោយថ្នាំសន្លប់",
+          "priceUsd": 300
+        },
+        {
+          "name": "97 វះកាត់យកដុំគីសនៅ កដៃ កែងដៃ ជង្គង់ កជើង",
+          "id": "vkt_num_1779246928596_97",
+          "priceUsd": 300
+        },
+        {
+          "id": "vkt_num_1779246928596_98",
+          "priceUsd": 250,
+          "name": "98 វះកាត់យកគីសសន្លាក់ (តូច និងល្មម)"
+        },
+        {
+          "priceUsd": 300,
+          "id": "vkt_num_1779246928596_99",
+          "name": "99 វះកាត់យកគីសសន្លាក់ (ធំ)"
+        },
+        {
+          "priceUsd": 300,
+          "id": "vkt_num_1779246928596_100",
+          "name": "100 វះប៉ះបិតស្បែក (តូចជាង ១០cm²)"
+        },
+        {
+          "priceUsd": 350,
+          "id": "vkt_num_1779246928596_101",
+          "name": "101 វះប៉ះបិតស្បែក (ធំជាង ១០cm²)"
+        },
+        {
+          "name": "102 កញ្ចប់វះកាត់ការបាក់ចំហអវៈយវៈខាងលើ",
+          "id": "vkt_num_1779246928596_102",
+          "priceUsd": 500
+        },
+        {
+          "id": "vkt_num_1779246928596_103",
+          "name": "103 កញ្ចប់វះកាត់ការបាក់ចំហអវៈយវៈខាងក្រោម",
+          "priceUsd": 500
+        },
+        {
+          "id": "vkt_num_1779246928596_104",
+          "name": "104 ករណីប្រើប្រាស់ Locking Plate Titanium ត្រូវបង់បន្ថែម",
+          "priceUsd": 250
+        }
+      ]
+    },
+    {
+      "id": "umxhysqip",
+      "name": "សេវាតម្តល់សព",
+      "prestations": [
+        {
+          "name": "សេវាសំរាប់ជនជាតិខ្មែរ និង បរទេស សំរាប់១ថ្ងៃ",
+          "id": "rrrhei2pj",
+          "priceUsd": 50
+        }
+      ]
+    }
+  ],
+  "doctors": [
+    "គាត ចាន់សកល",
+    "យិន​ ចាន់ត្រី",
+    "សុខ សម្ភស្ស",
+    "យន់ សេង",
+    "ឡេង ម៉ាទីន",
+    "ពៅ បញ្ញា",
+    "ស៊ឹម ភក្តី",
+    "ឡេង វ៉េង",
+    "សោម ដារ៉ា",
+    "ជា ពុទ្ធិឧត្តម",
+    "សុខ ជីវ័ន្ត",
+    "គឹម ដុល្លា",
+    "កែវ ច័ន្ទតារា",
+    "សួន ហេង",
+    "អ៊ុំ ច័ន្ទតារា",
+    "រស់ ចោមកល្យាណ",
+    "ហាក់​ បញ្ញាវឌ្ឍន៍",
+    "ប៊ុន ហុកឡាយ",
+    "អាន ឡាយ",
+    "ខាន់ សុខណា"
+  ],
+  "layout": "[{\"id\":\"header\",\"type\":\"header\",\"x\":22.85714285714286,\"y\":37.23807198660715,\"width\":\"754px\",\"height\":\"120px\",\"textAlign\":\"center\"},{\"id\":\"table\",\"type\":\"table\",\"x\":35.9047582145124,\"y\":383.333478655134,\"width\":720,\"height\":481,\"columns\":[{\"id\":\"col_1\",\"header\":\"Service\",\"width\":\"25%\",\"key\":\"service\"},{\"id\":\"col_2\",\"header\":\"Prestation\",\"width\":\"25%\",\"key\":\"prestation\"},{\"id\":\"col_3\",\"header\":\"PU($US)\",\"width\":\"12%\",\"key\":\"price\"},{\"id\":\"col_4\",\"header\":\"Qte\",\"width\":\"6%\",\"key\":\"quantity\"},{\"id\":\"col_5\",\"header\":\"Unité\",\"width\":\"8%\",\"key\":\"unit\"},{\"id\":\"col_6\",\"header\":\"Prix ($US)\",\"width\":\"12%\",\"key\":\"total\"},{\"id\":\"col_7\",\"header\":\"Prix (Riels)\",\"width\":\"12%\",\"key\":\"riels\"}],\"borderWidth\":1},{\"id\":\"footer\",\"type\":\"footer\",\"x\":387.2856774204799,\"y\":878.5714285714283,\"width\":372,\"height\":76,\"borderWidth\":1},{\"id\":\"text_1776953134424\",\"type\":\"text\",\"x\":54.28571428571429,\"y\":950.0000000000001,\"width\":200,\"height\":50,\"content\":\"អ្នកទទួលប្រាក់\",\"fontSize\":14,\"fontWeight\":\"normal\",\"textAlign\":\"left\",\"color\":\"#000000\"},{\"id\":\"text_1776953166561\",\"type\":\"text\",\"x\":45.7142857142856,\"y\":981.4285714285717,\"width\":200,\"height\":50,\"content\":\"Agent de recette\",\"fontSize\":14,\"fontWeight\":\"normal\",\"textAlign\":\"left\",\"color\":\"#000000\"},{\"id\":\"text_1776953197977\",\"type\":\"text\",\"x\":348.05194805194805,\"y\":47.142857142857146,\"width\":200,\"height\":73,\"content\":\"6\",\"fontSize\":58,\"fontWeight\":\"normal\",\"textAlign\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"\\\"Tacteing\\\", \\\"Khmer OS Tacteing\\\", sans-serif\"},{\"id\":\"text_skgvv421k\",\"type\":\"text\",\"x\":41,\"y\":200,\"width\":80,\"height\":160,\"content\":\"Nub\\nPatient\\nSexe, Age\\nOrigine\\nResidence\",\"fontSize\":13.5,\"fontFamily\":\"\\\"Khmer OS System\\\", \\\"Kantumruy Pro\\\", sans-serif\",\"lineHeight\":\"30px\"},{\"id\":\"text_pged44pmx\",\"type\":\"text\",\"x\":152.2857415335519,\"y\":200.1904296875,\"width\":297,\"height\":160,\"content\":\": {nub}\\n: {patientName}\\n: {gender}, {age} ans\\n: {origine}\\n: {residence}\",\"fontSize\":13.5,\"fontFamily\":\"\\\"Khmer OS System\\\", \\\"Kantumruy Pro\\\", sans-serif\",\"lineHeight\":\"30px\",\"fontWeight\":\"bold\"},{\"id\":\"text_rmnj2psgl\",\"type\":\"text\",\"x\":517,\"y\":200,\"width\":90,\"height\":160,\"content\":\"Facture N°\\nDate\\nGuichet\\nCashier\\nStatut\",\"fontSize\":13.5,\"fontFamily\":\"\\\"Khmer OS System\\\", \\\"Kantumruy Pro\\\", sans-serif\",\"lineHeight\":\"30px\"},{\"id\":\"text_zzinctt50\",\"type\":\"text\",\"x\":635,\"y\":200,\"width\":\"120px\",\"height\":\"160px\",\"content\":\": {invoiceNumber}\\n: {date}\\n: {guichet}\\n: {cashier}\\n: ហិរិញ្ញប្បទាន\",\"fontSize\":13.5,\"fontFamily\":\"\\\"Khmer OS System\\\", \\\"Kantumruy Pro\\\", sans-serif\",\"lineHeight\":\"30px\",\"fontWeight\":\"bold\"},{\"id\":\"qr_1778717809578\",\"type\":\"qrcode\",\"x\":35.42862025669556,\"y\":118.57142857142863,\"width\":\"76px\",\"height\":\"74px\",\"content\":\"{patientId}\",\"color\":\"#000000\"}]",
+  "hiddenDoctors": [],
+  "googleScriptUrl": "",
+  "settlementScriptUrl": "",
+  "updatedAt": 1780317028365,
+  "paymentRestrictions": [
+    {
+      "id": "r1",
+      "label": "Strictly Full Pay Services",
+      "triggerNames": [
+        "ផ្នែកជំងឺមាត់ធ្មេញ",
+        "ផ្នែកព្យាបាលជំងឺមាត់ធ្មេញ",
+        "ICU",
+        "បន្ទប់ពិសេស",
+        "Emergency Case",
+        "វះកាត់ដាក់ដែក",
+        "សេវាតម្កល់សព",
+        "សេវាបន្ទប់រថយន្តសង្គ្រោះ",
+        "សេវាតម្តល់សព"
+      ],
+      "disabledPaymentTypes": [
+        "បសស",
+        "មូលនិធិ",
+        "លើកលែង"
+      ]
+    },
+    {
+      "disabledPaymentTypes": [
+        "មូលនិធិ",
+        "លើកលែង"
+      ],
+      "label": "CT Scan Restrictions",
+      "triggerNames": [
+        "CT-SCAN IN",
+        "CT-SCAN-OUT",
+        "CT-SCAN-FOREIGNER"
+      ],
+      "id": "r2"
+    }
+  ],
+  "paymentTypes": [
+    "បង់ពេញថ្លៃ",
+    "បសស",
+    "មូលនិធិ",
+    "លើកលែង",
+    "បណ្តាក់"
+  ],
+  "backupTokens": null
+}
